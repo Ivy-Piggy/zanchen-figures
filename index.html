@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>簪花人物图 · 中国古代传统绘画中的簪花人物</title>
+  <meta name="description" content="探索中国古代传统绘画中簪花人物的艺术之美 — 从唐代《簪花仕女图》到清代仕女画，跨越千年的簪花文化">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+</head>
+<body>
+
+  <!-- ✦ 加载动画 -->
+  <div id="loader">
+    <div class="loader-brush"></div>
+    <p class="loader-text">墨韵流转</p>
+  </div>
+
+  <!-- ✦ 导航 -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">簪<span class="nav-logo-sub">花</span></a>
+      <div class="nav-links">
+        <a href="#intro" class="nav-link">序言</a>
+        <a href="#timeline" class="nav-link">年表</a>
+        <a href="#gallery" class="nav-link">画廊</a>
+        <a href="#about" class="nav-link">关于</a>
+      </div>
+      <button class="nav-toggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ✦ HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-subtitle" data-reveal>中国传统绘画</div>
+      <h1 class="hero-title" data-reveal>
+        <span class="hero-char" style="--i:0">簪</span>
+        <span class="hero-char" style="--i:1">花</span>
+        <span class="hero-char" style="--i:2">人</span>
+        <span class="hero-char" style="--i:3">物</span>
+        <span class="hero-char" style="--i:4">图</span>
+      </h1>
+      <p class="hero-desc" data-reveal>跨越千年的发间之美 —— 从盛唐到清末，<br>人物画中永不凋谢的花朵</p>
+      <div class="hero-actions" data-reveal>
+        <a href="#gallery" class="btn btn-primary">探索画廊</a>
+        <a href="#timeline" class="btn btn-outline">浏览年表</a>
+      </div>
+      <div class="hero-scroll" data-reveal>
+        <span>向下滚动</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </div>
+    <div class="hero-particles" id="hero-particles"></div>
+  </section>
+
+  <!-- ✦ 引言 -->
+  <section id="intro">
+    <div class="section-inner">
+      <div class="intro-grid">
+        <div class="intro-text" data-reveal>
+          <span class="section-tag">序言</span>
+          <h2>花间不朽</h2>
+          <div class="divider"></div>
+          <p class="intro-body">
+            「簪花」—— 将鲜花插戴于发髻或冠帽之上，是中国古代服饰文化中极为雅致的一环。 
+            在漫长的绘画史中，<strong>簪花人物</strong>不仅是美的载体，更是时代风尚、社会等级与审美理想的视觉档案。
+          </p>
+          <p class="intro-body">
+            从唐代周昉笔下雍容华贵的<em>《簪花仕女图》</em>，到宋代市井中男子簪花的流行风尚， 
+            再到明清仕女画中愈发精致的发间点缀——簪花，在绢帛之上，永不凋零。
+          </p>
+          <div class="intro-stat-row">
+            <div class="intro-stat">
+              <span class="stat-num">唐 — 清</span>
+              <span class="stat-label">跨越朝代</span>
+            </div>
+            <div class="intro-stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">传世名作</span>
+            </div>
+            <div class="intro-stat">
+              <span class="stat-num">🌸</span>
+              <span class="stat-label">花语千年</span>
+            </div>
+          </div>
+        </div>
+        <div class="intro-visual" data-reveal>
+          <div class="intro-visual-frame">
+            <div class="intro-visual-placeholder">
+              <span>簪花仕女图（局部）</span>
+              <div class="placeholder-icon">🖼️</div>
+            </div>
+          </div>
+          <p class="intro-caption">唐 · 周昉（传）《簪花仕女图》辽宁省博物馆藏</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ 年表时间线 -->
+  <section id="timeline">
+    <div class="section-inner">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">年表</span>
+        <h2>簪花千年</h2>
+        <div class="divider"></div>
+        <p>从宫廷到市井，从贵族到百姓 —— 簪花文化在中国绘画中的演进轨迹</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-track"></div>
+
+        <div class="timeline-era" data-era="tang" data-reveal>
+          <div class="era-dot"></div>
+          <div class="era-card">
+            <div class="era-header">
+              <span class="era-dynasty">唐</span>
+              <span class="era-year">618 — 907</span>
+            </div>
+            <h3 class="era-title">雍容花冠</h3>
+            <p class="era-desc">唐代贵族女性以簪花彰显身份，牡丹、荷花等大朵花卉盛行。周昉《簪花仕女图》为巅峰之作，画中贵妇头戴硕大花冠，尽显盛唐气象。</p>
+            <div class="era-works">
+              <span class="work-chip">《簪花仕女图》</span>
+              <span class="work-chip">《挥扇仕女图》</span>
+              <span class="work-chip">《调琴啜茗图》</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-era" data-era="song" data-reveal>
+          <div class="era-dot"></div>
+          <div class="era-card">
+            <div class="era-header">
+              <span class="era-dynasty">宋</span>
+              <span class="era-year">960 — 1279</span>
+            </div>
+            <h3 class="era-title">全民簪花</h3>
+            <p class="era-desc">宋代簪花之风达到鼎盛，男女皆可戴花。宫廷宴会赐花、科举簪花宴蔚然成风。《清明上河图》中可见各阶层戴花人物，婴戏图中童子簪花尤为生动。</p>
+            <div class="era-works">
+              <span class="work-chip">《清明上河图》</span>
+              <span class="work-chip">《秋庭戏婴图》</span>
+              <span class="work-chip">《货郎图》</span>
+              <span class="work-chip">《百子图》</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-era" data-era="yuan" data-reveal>
+          <div class="era-dot"></div>
+          <div class="era-card">
+            <div class="era-header">
+              <span class="era-dynasty">元</span>
+              <span class="era-year">1271 — 1368</span>
+            </div>
+            <h3 class="era-title">余韵流转</h3>
+            <p class="era-desc">元代簪花题材相对式微，但在人物画与壁画中仍有延续。受蒙古文化影响，发饰风格呈现多元融合，簪花造型更多样化。</p>
+            <div class="era-works">
+              <span class="work-chip">永乐宫壁画</span>
+              <span class="work-chip">敦煌元代壁画</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-era" data-era="ming" data-reveal>
+          <div class="era-dot"></div>
+          <div class="era-card">
+            <div class="era-header">
+              <span class="era-dynasty">明</span>
+              <span class="era-year">1368 — 1644</span>
+            </div>
+            <h3 class="era-title">精致再兴</h3>
+            <p class="era-desc">明代商品经济繁荣，仕女画重新兴盛。仇英、唐寅等大家笔下仕女簪花精致繁复，点翠工艺与金银花簪并存。《汉宫春晓图》中百余名宫女簪花各异。</p>
+            <div class="era-works">
+              <span class="work-chip">《汉宫春晓图》</span>
+              <span class="work-chip">《秋风纨扇图》</span>
+              <span class="work-chip">《百美图》</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-era" data-era="qing" data-reveal>
+          <div class="era-dot"></div>
+          <div class="era-card">
+            <div class="era-header">
+              <span class="era-dynasty">清</span>
+              <span class="era-year">1644 — 1912</span>
+            </div>
+            <h3 class="era-title">古典绝响</h3>
+            <p class="era-desc">清代簪花画风融合西洋写实技法，郎世宁引入光影透视。改琦、费丹旭的仕女画淡雅柔美，《雍正十二美人图》中发间花卉成为清代宫廷审美的经典符号。</p>
+            <div class="era-works">
+              <span class="work-chip">《雍正十二美人图》</span>
+              <span class="work-chip">《黛玉簪花图》</span>
+              <span class="work-chip">《百美图卷》</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ 画廊 -->
+  <section id="gallery">
+    <div class="section-inner">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">画廊</span>
+        <h2>传世名作</h2>
+        <div class="divider"></div>
+        <p>跨越五个朝代 · 精选传世画作中的簪花人物</p>
+      </div>
+
+      <!-- 筛选栏 -->
+      <div class="gallery-filters" data-reveal>
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="tang">唐</button>
+        <button class="filter-btn" data-filter="song">宋</button>
+        <button class="filter-btn" data-filter="yuan">元</button>
+        <button class="filter-btn" data-filter="ming">明</button>
+        <button class="filter-btn" data-filter="qing">清</button>
+      </div>
+
+      <!-- 画廊网格 -->
+      <div class="gallery-grid" id="gallery-grid">
+
+        <!-- 唐 -->
+        <div class="gallery-card" data-era="tang" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #8B4513, #D4A574);">
+            <div class="card-img-icon">🌸</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《簪花仕女图》" data-desc="唐代·周昉（传）·辽宁省博物馆藏" data-dynasty="唐">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>簪花仕女图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">唐</span>
+              <span class="card-author">周昉（传）</span>
+            </div>
+            <p>辽宁省博物馆 · 绢本设色</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="tang" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #6B3A2A, #C49A6C);">
+            <div class="card-img-icon">🌺</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《挥扇仕女图》" data-desc="唐代·周昉（传）·北京故宫博物院藏" data-dynasty="唐">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>挥扇仕女图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">唐</span>
+              <span class="card-author">周昉（传）</span>
+            </div>
+            <p>北京故宫博物院 · 绢本设色</p>
+          </div>
+        </div>
+
+        <!-- 宋 -->
+        <div class="gallery-card" data-era="song" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #2C3E50, #7F8C8D);">
+            <div class="card-img-icon">🏮</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《清明上河图》" data-desc="北宋·张择端·北京故宫博物院藏·簪花人物局部" data-dynasty="宋">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>清明上河图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">北宋</span>
+              <span class="card-author">张择端</span>
+            </div>
+            <p>北京故宫博物院 · 绢本设色（局部）</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="song" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #4A6741, #8FBC8F);">
+            <div class="card-img-icon">👶</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《秋庭戏婴图》" data-desc="南宋·苏汉臣·台北故宫博物院藏" data-dynasty="宋">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>秋庭戏婴图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">南宋</span>
+              <span class="card-author">苏汉臣</span>
+            </div>
+            <p>台北故宫博物院 · 绢本设色</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="song" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #8B7355, #D2B48C);">
+            <div class="card-img-icon">🎪</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《货郎图》" data-desc="南宋·李嵩·北京故宫博物院藏" data-dynasty="宋">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>货郎图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">南宋</span>
+              <span class="card-author">李嵩</span>
+            </div>
+            <p>北京故宫博物院 · 绢本设色</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="song" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #5D4037, #A1887F);">
+            <div class="card-img-icon">🎭</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《百子图》" data-desc="宋代·佚名·台北故宫博物院藏" data-dynasty="宋">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>百子图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">宋</span>
+              <span class="card-author">佚名</span>
+            </div>
+            <p>台北故宫博物院 · 绢本设色</p>
+          </div>
+        </div>
+
+        <!-- 元 -->
+        <div class="gallery-card" data-era="yuan" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #4A2C2A, #9E7B6B);">
+            <div class="card-img-icon">🪷</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="永乐宫壁画" data-desc="元代·山西芮城永乐宫·壁画局部" data-dynasty="元">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>永乐宫壁画</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">元</span>
+              <span class="card-author">佚名</span>
+            </div>
+            <p>山西芮城 · 壁画局部</p>
+          </div>
+        </div>
+
+        <!-- 明 -->
+        <div class="gallery-card" data-era="ming" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #C0392B, #E8A87C);">
+            <div class="card-img-icon">🏯</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《汉宫春晓图》" data-desc="明代·仇英·台北故宫博物院藏" data-dynasty="明">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>汉宫春晓图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">明</span>
+              <span class="card-author">仇英</span>
+            </div>
+            <p>台北故宫博物院 · 绢本设色</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="ming" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #2C1810, #8D6E63);">
+            <div class="card-img-icon">🍂</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《秋风纨扇图》" data-desc="明代·唐寅·上海博物馆藏" data-dynasty="明">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>秋风纨扇图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">明</span>
+              <span class="card-author">唐寅</span>
+            </div>
+            <p>上海博物馆 · 纸本墨笔</p>
+          </div>
+        </div>
+
+        <!-- 清 -->
+        <div class="gallery-card" data-era="qing" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #1A1A2E, #5C4D7D);">
+            <div class="card-img-icon">👑</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《雍正十二美人图》" data-desc="清代·佚名（宫廷画师）·北京故宫博物院藏" data-dynasty="清">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>雍正十二美人图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">清</span>
+              <span class="card-author">宫廷画师</span>
+            </div>
+            <p>北京故宫博物院 · 绢本设色</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="qing" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #4A3B32, #B8A99A);">
+            <div class="card-img-icon">📖</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《黛玉簪花图》" data-desc="清代·改琦·《红楼梦图咏》之一" data-dynasty="清">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>黛玉簪花图</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">清</span>
+              <span class="card-author">改琦</span>
+            </div>
+            <p>《红楼梦图咏》 · 木刻版画</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-era="qing" data-reveal>
+          <div class="card-img" style="background: linear-gradient(135deg, #2E4057, #8B9EB7);">
+            <div class="card-img-icon">🎨</div>
+            <div class="card-img-overlay">
+              <button class="card-expand" data-title="《百美图卷》" data-desc="清代·改琦·上海博物馆藏" data-dynasty="清">查看大图</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>百美图卷</h3>
+            <div class="card-meta">
+              <span class="card-dynasty">清</span>
+              <span class="card-author">改琦</span>
+            </div>
+            <p>上海博物馆 · 纸本设色</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ 灯箱 -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-image-area">
+        <div class="lightbox-placeholder">
+          <span id="lightbox-icon">🌸</span>
+          <p>图片待收录</p>
+        </div>
+      </div>
+      <div class="lightbox-info">
+        <h3 id="lightbox-title">作品名称</h3>
+        <p id="lightbox-desc">作者 · 收藏地</p>
+        <span id="lightbox-dynasty" class="card-dynasty">朝代</span>
+        <p class="lightbox-note">* 高清图像正在陆续收录中，敬请期待</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✦ 关于 -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text" data-reveal>
+          <span class="section-tag">关于</span>
+          <h2>关于本项目</h2>
+          <div class="divider"></div>
+          <p><strong>「簪花人物图」</strong>是一个开放的数字人文项目，致力于收集、整理和展示中国古代传统绘画中簪花人物的图像资料。</p>
+          <p>项目收录范围涵盖唐代至清代（公元618年–1912年）的传世画作，聚焦于人物发间花卉装饰的文化意涵与美学演变。</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="feature-icon">📚</span>
+              <div>
+                <h4>开放数据</h4>
+                <p>所有资料遵循开源协议，欢迎贡献</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">🎯</span>
+              <div>
+                <h4>学术导向</h4>
+                <p>基于博物馆公开资料与学术研究整理</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">🤝</span>
+              <div>
+                <h4>持续建设</h4>
+                <p>图像资料与研究成果持续更新中</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-cta" data-reveal>
+          <div class="cta-card">
+            <h3>贡献指南</h3>
+            <p>如果你有更多资料或高清图像，欢迎通过 GitHub 提交贡献。</p>
+            <a href="https://github.com/Ivy-Piggy/zanchen-figures" target="_blank" class="btn btn-primary">
+              GitHub 仓库 →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ 页脚 -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">簪花人物图</span>
+        <p>中国古代传统绘画中的簪花人物 · 开放数字人文项目</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Ivy-Piggy/zanchen-figures" target="_blank">GitHub</a>
+        <a href="#intro">序言</a>
+        <a href="#timeline">年表</a>
+        <a href="#gallery">画廊</a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ivy-Piggy · 基于 MIT 协议开源</p>
+        <p class="footer-quote">「花开堪折直须折，莫待无花空折枝」</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

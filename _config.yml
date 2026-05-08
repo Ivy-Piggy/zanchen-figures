@@ -1,0 +1,14 @@
+# GitHub Pages configuration
+title: 簪花人物图
+description: 中国古代传统绘画中的簪花人物 · Figures with Hair Flowers in Traditional Chinese Painting
+baseurl: "/zanchen-figures"
+url: "https://ivy-piggy.github.io"
+theme: null
+
+# Build settings
+markdown: kramdown
+exclude:
+  - scripts/
+  - references/
+  - Gemfile
+  - Gemfile.lock
