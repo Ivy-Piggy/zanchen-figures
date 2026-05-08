@@ -114,7 +114,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxTitle = document.getElementById('lightbox-title');
   const lightboxDesc = document.getElementById('lightbox-desc');
   const lightboxDynasty = document.getElementById('lightbox-dynasty');
-  const lightboxIcon = document.getElementById('lightbox-icon');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxPlaceholder = document.getElementById('lightbox-placeholder');
   const lightboxClose = document.querySelector('.lightbox-close');
 
   // Open lightbox
@@ -124,16 +125,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = btn.dataset.title;
       const desc = btn.dataset.desc;
       const dynasty = btn.dataset.dynasty;
-
-      // Get the icon from parent card
-      const card = btn.closest('.gallery-card');
-      const iconEl = card.querySelector('.card-img-icon');
-      const iconText = iconEl ? iconEl.textContent : '🌸';
+      const imgSrc = btn.dataset.img;
 
       lightboxTitle.textContent = title;
       lightboxDesc.textContent = desc;
       lightboxDynasty.textContent = dynasty;
-      lightboxIcon.textContent = iconText;
+
+      // Show image
+      if (imgSrc && lightboxImg) {
+        lightboxImg.src = imgSrc;
+        lightboxImg.alt = title;
+        lightboxImg.style.display = 'block';
+        if (lightboxPlaceholder) lightboxPlaceholder.style.display = 'none';
+      }
 
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';

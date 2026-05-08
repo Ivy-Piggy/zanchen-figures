@@ -824,6 +824,15 @@ button { cursor: pointer; border: none; background: none; font: inherit; color: 
   line-height: 1.6;
 }
 
+#lightbox-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
 .lightbox-note {
   margin-top: 24px;
   font-size: 12px;
